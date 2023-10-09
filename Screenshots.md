@@ -7,6 +7,14 @@ This is what you see first. It is where the player enters a username for the gam
 
 
 
+
+
+
+
+
+
+
+
 ![image](https://github.com/AlfredoLinguini/Learning-game-Andrew/assets/107818726/8b8b28fa-f106-4726-8879-2484bc9d432f)
 ![image](https://github.com/AlfredoLinguini/Learning-game-Andrew/assets/107818726/310c6646-70d1-4ce0-967b-26dbbe4f81d8)
 ![image](https://github.com/AlfredoLinguini/Learning-game-Andrew/assets/107818726/d27625a4-2bde-4ae1-a8d7-08d5138181b8)
