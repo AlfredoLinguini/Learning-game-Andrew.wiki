@@ -9,4 +9,5 @@ Status: Solved. With the way import works it can only import the game file once.
 
 
 Problem 3: A tried to implement an image in the first math level when you get 10 out of 10 answers correct, but it wouldn't open in the correct window. Attempts to fix it made it not open anymore.
+
 Status: NOT solved
